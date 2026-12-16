@@ -14,3 +14,9 @@ Or tap first:
 brew tap monitor-io/tap
 brew install monicli
 ```
+
+## Install `crontab-dashboard`
+
+```bash
+brew install monitor-io/tap/crontab-dashboard
+```

@@ -1,26 +1,26 @@
 class Monicli < Formula
   desc "Official Monitor.io CLI for cron job monitoring, telemetry, and API management"
   homepage "https://monitor.io"
-  version "34.1.0"
+  version "34.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/monitor-io/monicli/releases/download/v34.1.0/monicli_darwin_arm64.tar.gz"
-      sha256 "254a60c8ccaa0866f592f2d74febc3de2cb6c4a5aaa8437fe127702b8928a1f5"
+      url "https://github.com/monitor-io/monicli/releases/download/v34.2.0/monicli_darwin_arm64.tar.gz"
+      sha256 "407ac4794ad567a2f88aa7a7b02f97c1bb53385e87223e2ac5c58263e5b45e51"
     else
-      url "https://github.com/monitor-io/monicli/releases/download/v34.1.0/monicli_darwin_amd64.tar.gz"
-      sha256 "bccca342397bae1032741f886d5c2f1576450c823567b670a78832304567831a"
+      url "https://github.com/monitor-io/monicli/releases/download/v34.2.0/monicli_darwin_amd64.tar.gz"
+      sha256 "87f6502c259aa9444ac7b2e6241c3f729d1e92c27dcb4d077328412c94a509d8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/monitor-io/monicli/releases/download/v34.1.0/monicli_linux_arm64.tar.gz"
-      sha256 "4cfc15800ad66c231b023d8765b59d07c8f27b085bf538b5d67ce9d389adacb9"
+      url "https://github.com/monitor-io/monicli/releases/download/v34.2.0/monicli_linux_arm64.tar.gz"
+      sha256 "72dab20b551c6a2292188c2433c39946481f92a7f42acee03a7b56c7991c6440"
     else
-      url "https://github.com/monitor-io/monicli/releases/download/v34.1.0/monicli_linux_amd64.tar.gz"
-      sha256 "b02b55fa2cabda91ce42f0da82c3c43e59066eff466a59cef25f86feb1beaa45"
+      url "https://github.com/monitor-io/monicli/releases/download/v34.2.0/monicli_linux_amd64.tar.gz"
+      sha256 "37fd23a5aab46744cd72c7c911562fe6c3c1eb9ea383ab61edd527b9c2d430bb"
     end
   end
 
